@@ -1,0 +1,187 @@
+.ctaBanner {
+  position: relative;
+  overflow: hidden;
+  background: linear-gradient(135deg, 
+    var(--color-brand-magenta) 0%, 
+    #9B0D58 40%,
+    var(--color-brand-orange) 100%
+  );
+  padding: 6rem 0;
+}
+
+/* Decorative floating emojis */
+.decorLeft,
+.decorRight,
+.decorCenter {
+  position: absolute;
+  font-size: 6rem;
+  opacity: 0.08;
+  pointer-events: none;
+  animation: floatSlow 10s ease-in-out infinite;
+}
+
+.decorLeft {
+  left: 3%;
+  top: 50%;
+  transform: translateY(-50%);
+  animation-delay: 0s;
+}
+
+.decorRight {
+  right: 3%;
+  top: 50%;
+  transform: translateY(-50%);
+  animation-delay: 3s;
+}
+
+.decorCenter {
+  top: 10%;
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: 3rem;
+  animation-delay: 1.5s;
+}
+
+/* Content */
+.ctaContent {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 3rem;
+  text-align: center;
+  position: relative;
+  z-index: 1;
+}
+
+.ctaText {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.25rem;
+}
+
+.ctaEmoji {
+  font-size: 3rem;
+  animation: bounce-gentle 3s ease-in-out infinite;
+  display: block;
+}
+
+.ctaTitle {
+  font-family: var(--font-display);
+  font-size: clamp(2rem, 5vw, 3.5rem);
+  font-weight: 900;
+  color: var(--color-white) !important;
+  line-height: 1.15;
+  letter-spacing: -0.03em;
+}
+
+.ctaHighlight {
+  color: #FFE0A8;
+  text-shadow: 0 2px 20px rgba(255, 200, 100, 0.3);
+}
+
+.ctaSubtitle {
+  font-size: 1.125rem;
+  color: rgba(255, 255, 255, 0.8) !important;
+  max-width: 560px;
+  line-height: 1.65;
+}
+
+/* Actions */
+.ctaActions {
+  display: flex;
+  gap: 1.25rem;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+/* Info Bar */
+.ctaInfo {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+  flex-wrap: wrap;
+  justify-content: center;
+  background: rgba(0, 0, 0, 0.2);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  border-radius: var(--radius-2xl);
+  padding: 1.25rem 2.5rem;
+}
+
+.ctaInfoItem {
+  display: flex;
+  align-items: center;
+  gap: 0.875rem;
+}
+
+.ctaInfoIcon {
+  font-size: 1.5rem;
+  flex-shrink: 0;
+}
+
+.ctaInfoItem > div {
+  display: flex;
+  flex-direction: column;
+  gap: 0.125rem;
+  text-align: left;
+}
+
+.ctaInfoLabel {
+  font-size: 0.75rem;
+  color: rgba(255, 255, 255, 0.6);
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  font-weight: 600;
+}
+
+.ctaInfoValue {
+  font-family: var(--font-display);
+  font-size: 0.9375rem;
+  font-weight: 700;
+  color: var(--color-white);
+}
+
+a.ctaInfoValue:hover {
+  text-decoration: underline;
+  opacity: 0.85;
+}
+
+.ctaInfoDivider {
+  width: 1px;
+  height: 36px;
+  background: rgba(255, 255, 255, 0.2);
+  flex-shrink: 0;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .ctaBanner {
+    padding: 4rem 0;
+  }
+
+  .ctaInfo {
+    flex-direction: column;
+    gap: 1.5rem;
+    padding: 1.5rem 2rem;
+  }
+
+  .ctaInfoDivider {
+    width: 60px;
+    height: 1px;
+  }
+
+  .ctaInfoItem > div {
+    text-align: center;
+  }
+
+  .ctaInfoItem {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .ctaActions {
+    flex-direction: column;
+    align-items: center;
+  }
+}

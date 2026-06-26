@@ -1,0 +1,280 @@
+/* Shared Page Hero styles for Helados page */
+.heladosPage {
+  min-height: 100vh;
+}
+
+.pageHero {
+  position: relative;
+  background: linear-gradient(135deg, var(--color-brand-blue-dark) 0%, var(--color-brand-blue) 60%, var(--color-brand-magenta) 100%);
+  padding: 8rem 0 5rem;
+  overflow: hidden;
+}
+
+.pageHeroBlob1 {
+  position: absolute;
+  top: -100px;
+  right: -100px;
+  width: 400px;
+  height: 400px;
+  background: rgba(192, 19, 106, 0.3);
+  border-radius: 50%;
+  filter: blur(80px);
+  pointer-events: none;
+}
+
+.pageHeroBlob2 {
+  position: absolute;
+  bottom: 0;
+  left: 10%;
+  width: 300px;
+  height: 300px;
+  background: rgba(122, 196, 36, 0.2);
+  border-radius: 50%;
+  filter: blur(60px);
+  pointer-events: none;
+}
+
+.pageHeroContent {
+  position: relative;
+  z-index: 1;
+}
+
+.breadcrumb {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 1.5rem;
+  font-size: 0.875rem;
+  color: rgba(255, 255, 255, 0.6);
+}
+
+.breadcrumb a {
+  color: rgba(255, 255, 255, 0.6);
+  transition: color 0.2s;
+}
+
+.breadcrumb a:hover {
+  color: rgba(255, 255, 255, 0.9);
+}
+
+.pageTitle {
+  font-size: clamp(2.5rem, 6vw, 4.5rem);
+  font-weight: 900;
+  color: var(--color-white) !important;
+  margin-bottom: 1.25rem;
+  letter-spacing: -0.03em;
+}
+
+.pageSubtitle {
+  font-size: 1.125rem;
+  color: rgba(255, 255, 255, 0.75) !important;
+  max-width: 560px;
+  line-height: 1.7;
+}
+
+.pageHeroWave {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  line-height: 0;
+}
+
+.pageHeroWave svg {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* Filter Row */
+.heladosContent {
+  background: var(--color-cream);
+  padding: 4rem 0 6rem;
+}
+
+.filterRow {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-bottom: 3rem;
+}
+
+.filterBtn {
+  padding: 0.5rem 1.25rem;
+  border-radius: var(--radius-full);
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: 0.875rem;
+  background: var(--color-white);
+  border: 2px solid var(--color-gray-200);
+  color: var(--color-gray-600);
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.filterBtn:hover {
+  border-color: var(--color-brand-blue);
+  color: var(--color-brand-blue);
+  transform: translateY(-2px);
+}
+
+.filterActive {
+  background: var(--color-brand-blue);
+  border-color: var(--color-brand-blue);
+  color: var(--color-white) !important;
+  box-shadow: 0 4px 15px rgba(30, 45, 143, 0.3);
+}
+
+/* Helados Grid */
+.heladosGrid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1.5rem;
+  margin-bottom: 5rem;
+}
+
+.heladoCard {
+  position: relative;
+  background: var(--color-white);
+  border-radius: var(--radius-xl);
+  overflow: hidden;
+  box-shadow: var(--shadow-sm);
+  transition: all 0.35s ease;
+  border: 2px solid transparent;
+}
+
+.heladoCard:hover {
+  transform: translateY(-8px);
+  box-shadow: var(--shadow-xl);
+  border-color: var(--color-gray-200);
+}
+
+.heladoHighlight {
+  border-color: var(--color-brand-magenta);
+  box-shadow: 0 4px 20px rgba(192, 19, 106, 0.15);
+}
+
+.heladoFeaturedBadge {
+  position: absolute;
+  top: 0.75rem;
+  left: 0.75rem;
+  z-index: 2;
+  background: var(--color-brand-magenta);
+  color: var(--color-white);
+  font-family: var(--font-display);
+  font-size: 0.7rem;
+  font-weight: 700;
+  padding: 0.25rem 0.625rem;
+  border-radius: var(--radius-full);
+  letter-spacing: 0.04em;
+}
+
+.heladoImageBg {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 60%;
+  border-radius: var(--radius-xl) var(--radius-xl) 50% 50%;
+  pointer-events: none;
+}
+
+.heladoImageWrapper {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 1.5rem 1rem 0.5rem;
+  min-height: 180px;
+}
+
+.heladoImage {
+  object-fit: contain;
+  filter: drop-shadow(0 8px 20px rgba(0,0,0,0.15));
+  transition: transform 0.35s ease;
+  max-height: 140px;
+  width: auto;
+}
+
+.heladoCard:hover .heladoImage {
+  transform: scale(1.1) translateY(-5px);
+}
+
+.heladoInfo {
+  position: relative;
+  z-index: 1;
+  padding: 0.875rem 1.25rem 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.heladoEmoji {
+  font-size: 1.25rem;
+  margin-bottom: 0.25rem;
+}
+
+.heladoCat {
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.07em;
+}
+
+.heladoName {
+  font-family: var(--font-display);
+  font-size: 1.05rem;
+  font-weight: 800;
+  color: var(--color-brand-blue) !important;
+  line-height: 1.25;
+}
+
+.heladoDesc {
+  font-size: 0.8125rem;
+  color: var(--color-gray-600) !important;
+  line-height: 1.5;
+}
+
+/* Bottom CTA */
+.heladosBottomCta {
+  text-align: center;
+  background: var(--color-white);
+  border-radius: var(--radius-2xl);
+  padding: 3.5rem 2rem;
+  box-shadow: var(--shadow-lg);
+}
+
+.heladosBottomCta h3 {
+  font-size: 1.75rem;
+  margin-bottom: 0.75rem;
+  color: var(--color-brand-blue);
+}
+
+.heladosBottomCta p {
+  margin-bottom: 2rem;
+  font-size: 1.0625rem;
+}
+
+/* Responsive */
+@media (max-width: 1200px) {
+  .heladosGrid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (max-width: 900px) {
+  .heladosGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 520px) {
+  .heladosGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .filterRow {
+    gap: 0.5rem;
+  }
+}
